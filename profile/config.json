@@ -1,19 +1,19 @@
 {
   "username": "TanishBasu2002",
   "headerName": "TANISH",
-  "role": "Full stack developer building web apps with React, Next.js & Node.js",
+  "role": "Full stack developer — React, Next.js, Node.js & MongoDB",
   "location": "India",
   "about": [
     {
-      "message": "Building placement prep & Java DSA docs",
+      "message": "Building HackHubb & FigCraft open-source tools",
       "date": "today"
     },
     {
-      "message": "Learning Next.js & React Native",
+      "message": "Learning Next.js, React Native & Rust",
       "date": "this week"
     },
     {
-      "message": "Shipped Astro Starlight DSA portal",
+      "message": "Shipped MCA Syllabus Tracker & Solarius Labs web",
       "date": "last month"
     },
     {
@@ -22,62 +22,70 @@
     }
   ],
   "stack": [
-    { "name": "React", "slug": "react" },
-    { "name": "Next.js", "slug": "nextdotjs" },
-    { "name": "TypeScript", "slug": "typescript" },
-    { "name": "JavaScript", "slug": "javascript" },
-    { "name": "Node.js", "slug": "nodedotjs" },
-    { "name": "Express", "slug": "express" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css3" },
     { "name": "Tailwind", "slug": "tailwindcss" },
-    { "name": "MongoDB", "slug": "mongodb" },
-    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Express", "slug": "express" },
+    { "name": "Vite", "slug": "vite" },
+    { "name": "Next.js", "slug": "nextdotjs" },
     { "name": "Prisma", "slug": "prisma" },
-    { "name": "Java", "slug": "openjdk" },
-    { "name": "Python", "slug": "python" },
-    { "name": "Docker", "slug": "docker" },
     { "name": "Git", "slug": "git" },
     { "name": "Actions", "slug": "githubactions" },
-    { "name": "Vercel", "slug": "vercel" }
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "Vercel", "slug": "vercel" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Laravel", "slug": "laravel" },
+    { "name": "Flask", "slug": "flask" }
   ],
   "projects": [
     {
-      "name": "Apna_College",
-      "url": "https://github.com/TanishBasu2002/Apna_College",
-      "description": "Java DSA, aptitude, and placement prep with Astro docs.",
-      "language": "Java",
-      "languageColor": "#ED8B00",
-      "tags": ["DSA", "Java", "Astro"]
-    },
-    {
-      "name": "tanishbasu2002",
-      "url": "https://github.com/TanishBasu2002/tanishbasu2002",
-      "description": "Animated SVG GitHub profile cards built from squares.",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "tags": ["SVG", "Node.js", "CSS"]
-    },
-    {
-      "name": "dsa-docs",
-      "url": "https://dsa.tanishbasu.dev",
-      "description": "Interactive documentation site with trace tables & PDFs.",
+      "name": "HackHubb",
+      "url": "https://github.com/TanishBasu2002/HackHubb",
+      "description": "Fullstack Web Ecosystem for Developers.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "tags": ["Starlight", "Docs", "Pagefind"]
+      "tags": ["Next.js", "Prisma", "LiveKit"]
     },
     {
-      "name": "fullstack-api",
-      "url": "https://github.com/TanishBasu2002",
-      "description": "RESTful backend services with auth, Prisma & PostgreSQL.",
+      "name": "figcraft",
+      "url": "https://github.com/TanishBasu2002/figcraft",
+      "description": "Collaborative interface design & prototyping in Rust.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "tags": ["Rust", "Design", "Open Source"]
+    },
+    {
+      "name": "solarius-labs-web",
+      "url": "https://github.com/TanishBasu2002/solarius-labs-web",
+      "description": "Web platform & showcase built for Solarius Labs.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "tags": ["Node.js", "Prisma", "SQL"]
+      "tags": ["TypeScript", "Next.js", "Web"]
+    },
+    {
+      "name": "MCA-Syllabus-Tracker",
+      "url": "https://github.com/TanishBasu2002/Viyasagar-University-MCA-Syllebus-Tracker",
+      "description": "Vidyasagar University MCA syllabus progress tracker.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["TypeScript", "Tracker", "MCA"]
     }
   ],
   "links": [
     {
-      "label": "Instagram",
-      "slug": "instagram",
-      "url": "https://www.instagram.com/"
+      "label": "X / Twitter",
+      "slug": "x",
+      "url": "https://twitter.com/TanishBasu60653"
     },
     {
       "label": "GitHub",
@@ -94,5 +102,11 @@
       "slug": "gmail",
       "url": "mailto:tanishbasu50@gmail.com"
     }
-  ]
+  ],
+  "badges": {
+    "holopinUrl": "https://holopin.io/@tanishbasu2002",
+    "holopinImg": "https://holopin.me/tanishbasu2002",
+    "buyMeACoffeeUrl": "https://buymeacoffee.com/tanishbasu",
+    "visitCounterUrl": "https://visitcount.itsvg.in/api?id=TanishBasu2002&icon=5&color=12"
+  }
 }

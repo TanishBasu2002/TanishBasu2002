@@ -164,27 +164,46 @@ async function buildAvatarGrid() {
   try {
     await fs.access(avatarPath);
     const { data } = await sharp(avatarPath)
-      .resize(size, size, { fit: 'cover', position: 'attention' })
+      .resize(size, size, { fit: 'cover', position: 'centre' })
       .grayscale()
       .raw()
       .toBuffer({ resolveWithObject: true });
+
+    // Detect whether background is dark or light by sampling right-side & bottom-left corners
+    const cornerAvg = (
+      data[size - 1] +
+      data[size - 2] +
+      data[(size - 1) * size] +
+      data[(size - 1) * size + (size - 1)]
+    ) / 4;
+    const isDarkBg = cornerAvg < 90;
+
     const grid = [];
     for (let y = 0; y < size; y++) {
       const row = [];
       for (let x = 0; x < size; x++) {
         const lum = data[y * size + x]; // 0 (dark) .. 255 (bright)
-        // Treat very bright plain background (> 228) as level 0 (empty square)
-        if (lum > 228) {
-          row.push(0);
+        if (isDarkBg) {
+          // Dark studio background (< 38) -> empty square (0)
+          if (lum < 38) {
+            row.push(0);
+          } else {
+            // Map 38..245 -> 1..6 (6 = brightest face highlight)
+            const level = Math.min(6, Math.max(1, Math.ceil(((lum - 38) / 207) * 6)));
+            row.push(level);
+          }
         } else {
-          // Map 0..228 -> 6..1 (darker pixels = higher shade index)
-          const level = Math.min(6, Math.max(1, Math.ceil(((228 - lum) / 228) * 6)));
-          row.push(level);
+          if (lum > 228) {
+            row.push(0);
+          } else {
+            const level = Math.min(6, Math.max(1, Math.ceil(((228 - lum) / 228) * 6)));
+            row.push(level);
+          }
         }
       }
       grid.push(row);
     }
-    return grid;
+    return { grid, isDarkBg };
   } catch {
     // Deterministic geometric portrait silhouette fallback when avatar.jpg is not present yet
     const grid = [];
@@ -208,7 +227,7 @@ async function buildAvatarGrid() {
       }
       grid.push(row);
     }
-    return grid;
+    return { grid, isDarkBg: false };
   }
 }
 
@@ -324,16 +343,21 @@ function levelToIndex(level) {
   }
 }
 
-function renderHeader(config, avatarGrid, theme, fontCss) {
+function renderHeader(config, avatarData, theme, fontCss) {
   const t = THEMES[theme];
   const width = 1280, height = 420;
   const cell = 8, gap = 1.5, step = cell + gap;
   const startX = 36, startY = 22;
+  const { grid: avatarGrid, isDarkBg } = avatarData;
 
   let portraitSvg = '';
   for (let y = 0; y < 40; y++) {
     for (let x = 0; x < 40; x++) {
-      const shadeIdx = avatarGrid[y][x];
+      let shadeIdx = avatarGrid[y][x];
+      // Flip non-empty shades on light mode when source has a dark background so face highlights stay bright
+      if (isDarkBg && theme === 'light' && shadeIdx > 0) {
+        shadeIdx = 7 - shadeIdx;
+      }
       const fill = t.portrait[shadeIdx];
       const delay = ((x + y) * 0.015).toFixed(2);
       portraitSvg += `<rect x="${(startX + x * step).toFixed(1)}" y="${(startY + y * step).toFixed(1)}" width="${cell}" height="${cell}" rx="2" fill="${fill}" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s ${delay}s infinite;" />`;
@@ -447,11 +471,12 @@ function renderAbout(config, theme, fontCss) {
 
 function renderStack(config, theme, fontCss) {
   const t = THEMES[theme];
-  const width = 1280, height = 290;
-  const stack = (config.stack || []).slice(0, 16);
+  const stack = (config.stack || []).slice(0, 24);
   const cols = 8;
-  const tileW = 138, tileH = 96, gapX = 14, gapY = 14;
-  const startX = 40, startY = 64;
+  const rows = Math.ceil(stack.length / cols);
+  const tileW = 138, tileH = 88, gapX = 14, gapY = 12;
+  const startX = 40, startY = 62;
+  const width = 1280, height = startY + rows * (tileH + gapY) + 22;
 
   let tiles = '';
   stack.forEach((item, idx) => {
@@ -459,15 +484,15 @@ function renderStack(config, theme, fontCss) {
     const row = Math.floor(idx / cols);
     const x = startX + col * (tileW + gapX);
     const y = startY + row * (tileH + gapY);
-    const delay = (idx * 0.08).toFixed(2);
+    const delay = (idx * 0.06).toFixed(2);
     const iconPath = getIconPath(item.slug);
     tiles += `
       <g style="transform-box:fill-box;transform-origin:center;animation:flipIn 12s ${delay}s infinite;">
         <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="10" fill="${t.tileBg}" stroke="${t.border}" stroke-width="1" />
-        <g transform="translate(${x + tileW / 2 - 14}, ${y + 18}) scale(1.16)">
+        <g transform="translate(${x + tileW / 2 - 13}, ${y + 15}) scale(1.08)">
           <path d="${iconPath}" fill="${t.squares[3]}" />
         </g>
-        <text x="${x + tileW / 2}" y="${y + 74}" font-size="12" font-weight="600" text-anchor="middle" class="txt">${esc(item.name)}</text>
+        <text x="${x + tileW / 2}" y="${y + 68}" font-size="12" font-weight="600" text-anchor="middle" class="txt">${esc(item.name)}</text>
       </g>`;
   });
 
@@ -759,6 +784,15 @@ function buildReadme(config) {
     `<a href="${esc(l.url)}">${picture(`link-${i + 1}`, l.label, '23%')}</a>`
   );
 
+  const badges = config.badges || {};
+  const badgesBlock = (badges.holopinImg || badges.buyMeACoffeeUrl || badges.visitCounterUrl) ? `
+---
+
+${badges.holopinImg ? `### 🏆 Hacktoberfest Badges\n\n[![An image of @tanishbasu2002's Holopin badges, which is a link to view their full Holopin profile](${esc(badges.holopinImg)})](${esc(badges.holopinUrl)})\n` : ''}
+${badges.buyMeACoffeeUrl ? `[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](${esc(badges.buyMeACoffeeUrl)})` : ''}
+${badges.visitCounterUrl ? `[![Profile Visits](${esc(badges.visitCounterUrl)})](https://visitcount.itsvg.in)` : ''}
+` : '';
+
   return `<div align="center">
 
 ${picture('header', `${config.headerName} — ${config.role}`, '100%')}
@@ -783,7 +817,7 @@ ${projectLinks[3] || ''}
 ${linkButtons.join('\n')}
 
 ${picture('footer', 'git push origin main — Everything up-to-date', '100%')}
-
+${badgesBlock}
 </div>
 `;
 }
