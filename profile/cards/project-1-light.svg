@@ -8,9 +8,9 @@
   font-style: normal;
 }
     svg { font-family: 'JetBrains Mono', monospace; }
-    .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
-    .txt { fill: #1E0B0C; }
-    .muted { fill: #7A5E5A; }
+    .card-bg { fill: #F4F8FF; stroke: #DBEAFE; stroke-width: 1.5; }
+    .txt { fill: #0F172A; }
+    .muted { fill: #475569; }
     @keyframes popIn {
       0%, 100% { opacity: 1; transform: scale(1); }
       4% { opacity: 0; transform: scale(0.4); }
@@ -31,19 +31,19 @@
   <rect class="card-bg" x="1" y="1" width="628" height="208" rx="14" />
   
     <g style="animation:popIn 12s 0.00s infinite;">
-      <rect x="34" y="34" width="14" height="14" rx="3" fill="#E1141A" />
+      <rect x="34" y="34" width="14" height="14" rx="3" fill="#1D4ED8" />
       <text class="txt" x="58" y="46" font-size="18" font-weight="700">HackHubb</text>
       <circle cx="515" cy="41" r="6" fill="#3178C6" />
       <text class="muted" x="528" y="46" font-size="13" font-weight="600">TypeScript</text>
       <text class="muted" x="34" y="94" font-size="14">Fullstack Web Ecosystem for Developers.</text>
       
-      <rect x="34" y="148" width="81.5" height="28" rx="6" fill="#F6E8E2" stroke="#EAD3CC" />
+      <rect x="34" y="148" width="81.5" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE" />
       <text x="74.75" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">Next.js</text>
     
-      <rect x="125.5" y="148" width="73" height="28" rx="6" fill="#F6E8E2" stroke="#EAD3CC" />
+      <rect x="125.5" y="148" width="73" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE" />
       <text x="162" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">Prisma</text>
     
-      <rect x="208.5" y="148" width="81.5" height="28" rx="6" fill="#F6E8E2" stroke="#EAD3CC" />
+      <rect x="208.5" y="148" width="81.5" height="28" rx="6" fill="#EFF6FF" stroke="#DBEAFE" />
       <text x="249.25" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">LiveKit</text>
     
     </g>

@@ -8,9 +8,9 @@
   font-style: normal;
 }
     svg { font-family: 'JetBrains Mono', monospace; }
-    .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
-    .txt { fill: #1E0B0C; }
-    .muted { fill: #7A5E5A; }
+    .card-bg { fill: #F4F8FF; stroke: #DBEAFE; stroke-width: 1.5; }
+    .txt { fill: #0F172A; }
+    .muted { fill: #475569; }
     @keyframes popIn {
       0%, 100% { opacity: 1; transform: scale(1); }
       4% { opacity: 0; transform: scale(0.4); }
@@ -31,6 +31,6 @@
   <rect class="card-bg" x="1" y="1" width="1278" height="72" rx="14" />
   
     <text class="muted" x="40" y="42" font-size="14" font-weight="700">FEATURED PROJECTS</text>
-    <rect x="1090" y="29" width="16" height="16" rx="3" fill="#F1E2DD" style="animation:popIn 12s 0.00s infinite;" /><rect x="1114" y="29" width="16" height="16" rx="3" fill="#F7C6BF" style="animation:popIn 12s 0.10s infinite;" /><rect x="1138" y="29" width="16" height="16" rx="3" fill="#F08A80" style="animation:popIn 12s 0.20s infinite;" /><rect x="1162" y="29" width="16" height="16" rx="3" fill="#E1141A" style="animation:popIn 12s 0.30s infinite;" /><rect x="1186" y="29" width="16" height="16" rx="3" fill="#9A0B10" style="animation:popIn 12s 0.40s infinite;" /><rect x="1210" y="29" width="16" height="16" rx="3" fill="#F1E2DD" style="animation:popIn 12s 0.50s infinite;" />
+    <rect x="1090" y="29" width="16" height="16" rx="3" fill="#DBEAFE" style="animation:popIn 12s 0.00s infinite;" /><rect x="1114" y="29" width="16" height="16" rx="3" fill="#93C5FD" style="animation:popIn 12s 0.10s infinite;" /><rect x="1138" y="29" width="16" height="16" rx="3" fill="#3B82F6" style="animation:popIn 12s 0.20s infinite;" /><rect x="1162" y="29" width="16" height="16" rx="3" fill="#1D4ED8" style="animation:popIn 12s 0.30s infinite;" /><rect x="1186" y="29" width="16" height="16" rx="3" fill="#1E3A8A" style="animation:popIn 12s 0.40s infinite;" /><rect x="1210" y="29" width="16" height="16" rx="3" fill="#DBEAFE" style="animation:popIn 12s 0.50s infinite;" />
   
 </svg>

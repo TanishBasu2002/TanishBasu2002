@@ -8,9 +8,9 @@
   font-style: normal;
 }
     svg { font-family: 'JetBrains Mono', monospace; }
-    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
-    .txt { fill: #FBF3EC; }
-    .muted { fill: #A98F8B; }
+    .card-bg { fill: #090D16; stroke: #1E293B; stroke-width: 1.5; }
+    .txt { fill: #EFF6FF; }
+    .muted { fill: #94A3B8; }
     @keyframes popIn {
       0%, 100% { opacity: 1; transform: scale(1); }
       4% { opacity: 0; transform: scale(0.4); }
@@ -31,19 +31,19 @@
   <rect class="card-bg" x="1" y="1" width="628" height="208" rx="14" />
   
     <g style="animation:popIn 12s 0.15s infinite;">
-      <rect x="34" y="34" width="14" height="14" rx="3" fill="#E1141A" />
+      <rect x="34" y="34" width="14" height="14" rx="3" fill="#60A5FA" />
       <text class="txt" x="58" y="46" font-size="18" font-weight="700">figcraft</text>
       <circle cx="515" cy="41" r="6" fill="#DEA584" />
       <text class="muted" x="528" y="46" font-size="13" font-weight="600">Rust</text>
       <text class="muted" x="34" y="94" font-size="14">Collaborative interface design &amp; prototyping in Rust.</text>
       
-      <rect x="34" y="148" width="56" height="28" rx="6" fill="#1D0F10" stroke="#2E1A1C" />
+      <rect x="34" y="148" width="56" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
       <text x="62" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">Rust</text>
     
-      <rect x="100" y="148" width="73" height="28" rx="6" fill="#1D0F10" stroke="#2E1A1C" />
+      <rect x="100" y="148" width="73" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
       <text x="136.5" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">Design</text>
     
-      <rect x="183" y="148" width="115.5" height="28" rx="6" fill="#1D0F10" stroke="#2E1A1C" />
+      <rect x="183" y="148" width="115.5" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
       <text x="240.75" y="166" font-size="12" font-weight="600" text-anchor="middle" class="txt">Open Source</text>
     
     </g>

@@ -8,9 +8,9 @@
   font-style: normal;
 }
     svg { font-family: 'JetBrains Mono', monospace; }
-    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
-    .txt { fill: #FBF3EC; }
-    .muted { fill: #A98F8B; }
+    .card-bg { fill: #090D16; stroke: #1E293B; stroke-width: 1.5; }
+    .txt { fill: #EFF6FF; }
+    .muted { fill: #94A3B8; }
     @keyframes popIn {
       0%, 100% { opacity: 1; transform: scale(1); }
       4% { opacity: 0; transform: scale(0.4); }
@@ -39,29 +39,29 @@
   <rect class="card-bg" x="1" y="1" width="1278" height="298" rx="14" />
   
     <text class="muted" x="44" y="42" font-size="13" font-weight="700">$ git log --graph --oneline --decorate</text>
-    <line x1="58" y1="92" x2="58" y2="236" stroke="#9A1218" stroke-width="2.5" stroke-dasharray="240" style="animation:drawBranch 12s 0s infinite;" />
+    <line x1="58" y1="92" x2="58" y2="236" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="240" style="animation:drawBranch 12s 0s infinite;" />
     
       <g style="animation:popIn 12s 0.00s infinite;">
-        <circle cx="58" cy="87" r="6" fill="#E1141A" stroke="#140A0B" stroke-width="2" />
-        <text x="86" y="92" font-size="15" font-weight="700" fill="#E1141A">00e2524</text>
-        <text x="172" y="92" font-size="15" class="txt">Building HackHubb &amp; FigCraft open-source tools<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <circle cx="58" cy="87" r="6" fill="#60A5FA" stroke="#090D16" stroke-width="2" />
+        <text x="86" y="92" font-size="15" font-weight="700" fill="#60A5FA">00e2524</text>
+        <text x="172" y="92" font-size="15" class="txt">Building HackHubb &amp; FigCraft open-source tools<tspan fill="#60A5FA" font-weight="700"> (HEAD -&gt; main)</tspan></text>
         <text x="1236" y="92" font-size="13" text-anchor="end" class="muted">today</text>
       </g>
       <g style="animation:popIn 12s 0.25s infinite;">
-        <circle cx="58" cy="135" r="6" fill="#9A1218" stroke="#140A0B" stroke-width="2" />
-        <text x="86" y="140" font-size="15" font-weight="700" fill="#E1141A">67d49c2</text>
+        <circle cx="58" cy="135" r="6" fill="#2563EB" stroke="#090D16" stroke-width="2" />
+        <text x="86" y="140" font-size="15" font-weight="700" fill="#60A5FA">67d49c2</text>
         <text x="172" y="140" font-size="15" class="txt">Learning Next.js, React Native &amp; Rust</text>
         <text x="1236" y="140" font-size="13" text-anchor="end" class="muted">this week</text>
       </g>
       <g style="animation:popIn 12s 0.50s infinite;">
-        <circle cx="58" cy="183" r="6" fill="#9A1218" stroke="#140A0B" stroke-width="2" />
-        <text x="86" y="188" font-size="15" font-weight="700" fill="#E1141A">18d7dfd</text>
+        <circle cx="58" cy="183" r="6" fill="#2563EB" stroke="#090D16" stroke-width="2" />
+        <text x="86" y="188" font-size="15" font-weight="700" fill="#60A5FA">18d7dfd</text>
         <text x="172" y="188" font-size="15" class="txt">Shipped MCA Syllabus Tracker &amp; Solarius Labs web</text>
         <text x="1236" y="188" font-size="13" text-anchor="end" class="muted">last month</text>
       </g>
       <g style="animation:popIn 12s 0.75s infinite;">
-        <circle cx="58" cy="231" r="6" fill="#9A1218" stroke="#140A0B" stroke-width="2" />
-        <text x="86" y="236" font-size="15" font-weight="700" fill="#E1141A">28b42e5</text>
+        <circle cx="58" cy="231" r="6" fill="#2563EB" stroke="#090D16" stroke-width="2" />
+        <text x="86" y="236" font-size="15" font-weight="700" fill="#60A5FA">28b42e5</text>
         <text x="172" y="236" font-size="15" class="txt">Started full-stack dev journey</text>
         <text x="1236" y="236" font-size="13" text-anchor="end" class="muted">2024</text>
       </g>

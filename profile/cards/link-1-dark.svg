@@ -8,9 +8,9 @@
   font-style: normal;
 }
     svg { font-family: 'JetBrains Mono', monospace; }
-    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
-    .txt { fill: #FBF3EC; }
-    .muted { fill: #A98F8B; }
+    .card-bg { fill: #090D16; stroke: #1E293B; stroke-width: 1.5; }
+    .txt { fill: #EFF6FF; }
+    .muted { fill: #94A3B8; }
     @keyframes popIn {
       0%, 100% { opacity: 1; transform: scale(1); }
       4% { opacity: 0; transform: scale(0.4); }
@@ -31,9 +31,9 @@
   <rect class="card-bg" x="1" y="1" width="298" height="82" rx="14" />
   
     <g style="animation:popIn 12s 0.00s infinite;">
-      <rect x="20" y="20" width="44" height="44" rx="10" fill="#1D0F10" stroke="#2E1A1C" />
+      <rect x="20" y="20" width="44" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
       <g transform="translate(30, 30) scale(1)">
-        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#E1141A" />
+        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#60A5FA" />
       </g>
       <text class="txt" x="82" y="48" font-size="16" font-weight="700">X / Twitter</text>
       <text class="muted" x="272" y="47" font-size="15" text-anchor="end">→</text>

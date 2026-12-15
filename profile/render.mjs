@@ -15,22 +15,22 @@ const cardsDir = path.join(__dirname, 'cards');
 
 const THEMES = {
   light: {
-    card: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    muted: '#7A5E5A',
-    squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    portrait: ['#F1E2DD', '#F9DAD5', '#F4B1A9', '#EA7C72', '#E1141A', '#B80F14', '#6E070B'],
-    tileBg: '#F6E8E2',
+    card: '#F4F8FF',
+    border: '#DBEAFE',
+    text: '#0F172A',
+    muted: '#475569',
+    squares: ['#DBEAFE', '#93C5FD', '#3B82F6', '#1D4ED8', '#1E3A8A'],
+    portrait: ['#DBEAFE', '#BFDBFE', '#93C5FD', '#60A5FA', '#3B82F6', '#1D4ED8', '#1E3A8A'],
+    tileBg: '#EFF6FF',
   },
   dark: {
-    card: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    muted: '#A98F8B',
-    squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    portrait: ['#24100F', '#4A0C10', '#730F15', '#9E1219', '#D6151B', '#F04A4E', '#FF8E90'],
-    tileBg: '#1D0F10',
+    card: '#090D16',
+    border: '#1E293B',
+    text: '#EFF6FF',
+    muted: '#94A3B8',
+    squares: ['#172554', '#1E40AF', '#2563EB', '#60A5FA', '#DBEAFE'],
+    portrait: ['#0F172A', '#172554', '#1E3A8A', '#1D4ED8', '#3B82F6', '#93C5FD', '#DBEAFE'],
+    tileBg: '#0F172A',
   },
 };
 
@@ -163,8 +163,15 @@ async function buildAvatarGrid() {
   const size = 40;
   try {
     await fs.access(avatarPath);
+    const meta = await sharp(avatarPath).metadata();
+    const minDim = Math.min(meta.width || 400, meta.height || 400);
+    // Tighter crop from hair to chin (~82% of shortest dimension, slightly upper-centered)
+    const cropSize = Math.round(minDim * 0.82);
+    const left = Math.max(0, Math.round(((meta.width || minDim) - cropSize) * 0.55));
+    const top = Math.max(0, Math.round(((meta.height || minDim) - cropSize) * 0.35));
     const { data } = await sharp(avatarPath)
-      .resize(size, size, { fit: 'cover', position: 'centre' })
+      .extract({ left, top, width: cropSize, height: cropSize })
+      .resize(size, size, { fit: 'cover' })
       .grayscale()
       .raw()
       .toBuffer({ resolveWithObject: true });
