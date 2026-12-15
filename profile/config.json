@@ -1,0 +1,98 @@
+{
+  "username": "TanishBasu2002",
+  "headerName": "TANISH",
+  "role": "Full stack developer building web apps with React, Next.js & Node.js",
+  "location": "India",
+  "about": [
+    {
+      "message": "Building placement prep & Java DSA docs",
+      "date": "today"
+    },
+    {
+      "message": "Learning Next.js & React Native",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Astro Starlight DSA portal",
+      "date": "last month"
+    },
+    {
+      "message": "Started full-stack dev journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express", "slug": "express" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Prisma", "slug": "prisma" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Actions", "slug": "githubactions" },
+    { "name": "Vercel", "slug": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Apna_College",
+      "url": "https://github.com/TanishBasu2002/Apna_College",
+      "description": "Java DSA, aptitude, and placement prep with Astro docs.",
+      "language": "Java",
+      "languageColor": "#ED8B00",
+      "tags": ["DSA", "Java", "Astro"]
+    },
+    {
+      "name": "tanishbasu2002",
+      "url": "https://github.com/TanishBasu2002/tanishbasu2002",
+      "description": "Animated SVG GitHub profile cards built from squares.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["SVG", "Node.js", "CSS"]
+    },
+    {
+      "name": "dsa-docs",
+      "url": "https://dsa.tanishbasu.dev",
+      "description": "Interactive documentation site with trace tables & PDFs.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Starlight", "Docs", "Pagefind"]
+    },
+    {
+      "name": "fullstack-api",
+      "url": "https://github.com/TanishBasu2002",
+      "description": "RESTful backend services with auth, Prisma & PostgreSQL.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Node.js", "Prisma", "SQL"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/TanishBasu2002"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/tanish-basu/"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:tanishbasu50@gmail.com"
+    }
+  ]
+}

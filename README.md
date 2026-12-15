@@ -1,50 +1,93 @@
-# Hi ... I'm Tanish Basu ... <img src="https://user-images.githubusercontent.com/106914208/213784696-b80e8b33-736a-476e-9e30-c9ec6dbcb6ea.gif" width="35" />
 <div align="center">
-<img src="https://user-images.githubusercontent.com/106914208/213787558-aac27827-0e53-4125-9de9-23d6e18470ec.gif" width="600"/>
 
-<b>**Hey there! I'm Tanish Basu, an full stack developer and enthusiast of web development and programming with a solid skill set in React, NextJS, NodeJS, MongoDB. I'm also open to remote work, so feel free to contact me.**</b><img align="center" src="https://user-images.githubusercontent.com/106914208/213798287-746b0702-c178-4d5f-a19a-f44a03ac3465.gif" width="25" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="TANISH — Full stack developer building web apps with React, Next.js &amp; Node.js" src="profile/cards/header-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About me git log" src="profile/cards/about-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="Tech stack" src="profile/cards/stack-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub stats" src="profile/cards/stats-light.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="Top languages" src="profile/cards/languages-light.svg" width="49%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="Contribution streak" src="profile/cards/streak-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
+  <img alt="Featured projects" src="profile/cards/projects-heading-light.svg" width="100%">
+</picture>
+
+<a href="https://github.com/TanishBasu2002/Apna_College"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img alt="Apna_College — Java DSA, aptitude, and placement prep with Astro docs." src="profile/cards/project-1-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/TanishBasu2002/tanishbasu2002"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img alt="tanishbasu2002 — Animated SVG GitHub profile cards built from squares." src="profile/cards/project-2-light.svg" width="49%">
+</picture></a>
+
+<a href="https://dsa.tanishbasu.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img alt="dsa-docs — Interactive documentation site with trace tables &amp; PDFs." src="profile/cards/project-3-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/TanishBasu2002"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img alt="fullstack-api — RESTful backend services with auth, Prisma &amp; PostgreSQL." src="profile/cards/project-4-light.svg" width="49%">
+</picture></a>
+
+<a href="https://www.instagram.com/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+  <img alt="Instagram" src="profile/cards/link-1-light.svg" width="23%">
+</picture></a>
+<a href="https://github.com/TanishBasu2002"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+  <img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%">
+</picture></a>
+<a href="https://www.linkedin.com/in/tanish-basu/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+  <img alt="LinkedIn" src="profile/cards/link-3-light.svg" width="23%">
+</picture></a>
+<a href="mailto:tanishbasu50@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+  <img alt="Email" src="profile/cards/link-4-light.svg" width="23%">
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
+</picture>
+
 </div>
-
----
-
-# 💫 About Me: <img align="center" src="https://user-images.githubusercontent.com/106914208/213806625-795bf34c-ff4c-47ec-a094-c2b538209d9e.gif" width="30" />
-
-- 🌱 I’m currently learning **Next.Js and React Native**
-
-- 💬 Ask me about **React Next.js and React Native**
-
-- 📫 How to reach me **tanishbasu50gmail.com**
-## 🌐 Socials:
-  <a href="https://www.linkedin.com/in/tanish-basu/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://twitter.com/TanishBasu60653">
-    <img src="https://skillicons.dev/icons?i=twitter" />
-  </a>
-  <a href="https://www.linkedin.com/in/tanish-basu/">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-
-## Skills:
-
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,nodejs,react,express,vite,nextjs,prisma,git,github,githubactions,mysql,mongodb,supabase,netlify,vercel,vscode,docker,cpp,java,python,linux,php,laravel,flask,sqlite" />
-  </a>
-  
-## My Badges Of Hacktober
-[![An image of @tanishbasu2002's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/tanishbasu2002)](https://holopin.io/@tanishbasu2002)
-<br>
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TanishBasu2002&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=TanishBasu2002&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TanishBasu2002&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=TanishBasu2002&icon=5&color=12)](https://visitcount.itsvg.in)
-
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tanishbasu) 
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
