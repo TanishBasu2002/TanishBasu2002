@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Cards Preview — TanishBasu2002</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      padding: 24px;
+    }
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-group { display: flex; gap: 8px; }
+    button {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      background: #21262d;
+      color: #e6edf3;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button.active {
+      background: #E1141A;
+      border-color: #E1141A;
+      color: #fff;
+    }
+    .readme-frame {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid #30363d;
+      background: #0d1117;
+    }
+    .readme-frame.light {
+      background: #ffffff;
+      border-color: #d0d7de;
+      color: #1f2328;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .w100 { width: 100%; display: block; }
+    .w49 { width: 49%; display: inline-block; }
+    .w23 { width: 23.5%; display: inline-block; }
+    img { width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>GitHub Profile Cards Preview</strong> (GitHub README width: 896px)
+    </div>
+    <div class="btn-group">
+      <button id="btn-dark" class="active" onclick="setTheme('dark')">Dark Mode</button>
+      <button id="btn-light" onclick="setTheme('light')">Light Mode</button>
+    </div>
+  </div>
+
+  <div id="frame" class="readme-frame">
+    <div class="row"><img class="w100" data-card="header" alt="Header" /></div>
+    <div class="row"><img class="w100" data-card="about" alt="About" /></div>
+    <div class="row"><img class="w100" data-card="stack" alt="Stack" /></div>
+    <div class="row">
+      <img class="w49" data-card="stats" alt="Stats" />
+      <img class="w49" data-card="languages" alt="Languages" />
+    </div>
+    <div class="row"><img class="w100" data-card="streak" alt="Streak" /></div>
+    <div class="row"><img class="w100" data-card="projects-heading" alt="Projects" /></div>
+    <div class="row">
+      <img class="w49" data-card="project-1" alt="Project 1" />
+      <img class="w49" data-card="project-2" alt="Project 2" />
+      <img class="w49" data-card="project-3" alt="Project 3" />
+      <img class="w49" data-card="project-4" alt="Project 4" />
+    </div>
+    <div class="row">
+      <img class="w23" data-card="link-1" alt="Link 1" />
+      <img class="w23" data-card="link-2" alt="Link 2" />
+      <img class="w23" data-card="link-3" alt="Link 3" />
+      <img class="w23" data-card="link-4" alt="Link 4" />
+    </div>
+    <div class="row"><img class="w100" data-card="footer" alt="Footer" /></div>
+  </div>
+
+  <script>
+    function setTheme(theme) {
+      const frame = document.getElementById('frame');
+      document.body.style.background = theme === 'light' ? '#f6f8fa' : '#0d1117';
+      document.body.style.color = theme === 'light' ? '#1f2328' : '#e6edf3';
+      frame.className = 'readme-frame ' + (theme === 'light' ? 'light' : '');
+      document.getElementById('btn-dark').classList.toggle('active', theme === 'dark');
+      document.getElementById('btn-light').classList.toggle('active', theme === 'light');
+      document.querySelectorAll('img[data-card]').forEach((img) => {
+        img.src = 'cards/' + img.dataset.card + '-' + theme + '.svg';
+      });
+    }
+    setTheme('dark');
+  </script>
+</body>
+</html>
