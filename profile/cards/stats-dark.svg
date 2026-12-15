@@ -39,26 +39,26 @@
   <rect class="card-bg" x="1" y="1" width="628" height="338" rx="14" />
   
     <text class="muted" x="34" y="38" font-size="13" font-weight="700">GITHUB STATS</text>
-    <text class="muted" x="596" y="38" font-size="11" text-anchor="end">Sample data</text>
     
-      <rect x="52" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.00s infinite;" /><rect x="52" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.05s infinite;" /><rect x="52" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.10s infinite;" /><rect x="52" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.15s infinite;" /><rect x="52" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.20s infinite;" /><rect x="52" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.25s infinite;" /><rect x="52" y="150" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.30s infinite;" /><rect x="52" y="132" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.35s infinite;" /><rect x="52" y="114" width="68" height="14" rx="3" fill="#FF5A5E" style="animation:dropIn 12s 0.40s infinite;" /><rect x="52" y="96" width="68" height="14" rx="3" fill="#FF5A5E" style="animation:dropIn 12s 0.45s infinite;" />
-      <text x="86" y="86" font-size="16" font-weight="700" text-anchor="middle" class="txt">486</text>
+    
+      <rect x="52" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.00s infinite;" /><rect x="52" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.05s infinite;" /><rect x="52" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.10s infinite;" /><rect x="52" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.15s infinite;" /><rect x="52" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.20s infinite;" /><rect x="52" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.25s infinite;" /><rect x="52" y="150" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.30s infinite;" />
+      <text x="86" y="140" font-size="16" font-weight="700" text-anchor="middle" class="txt">70</text>
       <text x="86" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Commits</text>
     
-      <rect x="164" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.12s infinite;" /><rect x="164" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.17s infinite;" /><rect x="164" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.22s infinite;" /><rect x="164" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.27s infinite;" /><rect x="164" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.32s infinite;" /><rect x="164" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.37s infinite;" />
-      <text x="198" y="158" font-size="16" font-weight="700" text-anchor="middle" class="txt">34</text>
+      <rect x="164" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.12s infinite;" />
+      <text x="198" y="248" font-size="16" font-weight="700" text-anchor="middle" class="txt">1</text>
       <text x="198" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">PRs</text>
     
-      <rect x="276" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.24s infinite;" /><rect x="276" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.29s infinite;" /><rect x="276" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.34s infinite;" /><rect x="276" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.39s infinite;" /><rect x="276" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.44s infinite;" />
-      <text x="310" y="176" font-size="16" font-weight="700" text-anchor="middle" class="txt">19</text>
+      <rect x="276" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.24s infinite;" />
+      <text x="310" y="248" font-size="16" font-weight="700" text-anchor="middle" class="txt">0</text>
       <text x="310" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Issues</text>
     
       <rect x="388" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.36s infinite;" /><rect x="388" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.41s infinite;" /><rect x="388" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.46s infinite;" /><rect x="388" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.51s infinite;" /><rect x="388" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.56s infinite;" /><rect x="388" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.61s infinite;" />
-      <text x="422" y="158" font-size="16" font-weight="700" text-anchor="middle" class="txt">42</text>
+      <text x="422" y="158" font-size="16" font-weight="700" text-anchor="middle" class="txt">31</text>
       <text x="422" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Stars</text>
     
       <rect x="500" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.48s infinite;" /><rect x="500" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.53s infinite;" /><rect x="500" y="222" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.58s infinite;" /><rect x="500" y="204" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.63s infinite;" /><rect x="500" y="186" width="68" height="14" rx="3" fill="#9A1218" style="animation:dropIn 12s 0.68s infinite;" /><rect x="500" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.73s infinite;" />
-      <text x="534" y="158" font-size="16" font-weight="700" text-anchor="middle" class="txt">28</text>
+      <text x="534" y="158" font-size="16" font-weight="700" text-anchor="middle" class="txt">41</text>
       <text x="534" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Repos</text>
     
   
