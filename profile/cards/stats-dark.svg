@@ -45,8 +45,8 @@
       <text x="86" y="140" font-size="16" font-weight="700" text-anchor="middle" class="txt">70</text>
       <text x="86" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Commits</text>
     
-      <rect x="164" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.12s infinite;" />
-      <text x="198" y="248" font-size="16" font-weight="700" text-anchor="middle" class="txt">1</text>
+      <rect x="164" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.12s infinite;" /><rect x="164" y="240" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.17s infinite;" />
+      <text x="198" y="230" font-size="16" font-weight="700" text-anchor="middle" class="txt">2</text>
       <text x="198" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">PRs</text>
     
       <rect x="276" y="258" width="68" height="14" rx="3" fill="#5A0D12" style="animation:dropIn 12s 0.24s infinite;" />
