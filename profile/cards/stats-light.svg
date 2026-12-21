@@ -42,7 +42,7 @@
     
     
       <rect x="52" y="258" width="68" height="14" rx="3" fill="#F7C6BF" style="animation:dropIn 12s 0.00s infinite;" /><rect x="52" y="240" width="68" height="14" rx="3" fill="#F7C6BF" style="animation:dropIn 12s 0.05s infinite;" /><rect x="52" y="222" width="68" height="14" rx="3" fill="#F7C6BF" style="animation:dropIn 12s 0.10s infinite;" /><rect x="52" y="204" width="68" height="14" rx="3" fill="#F08A80" style="animation:dropIn 12s 0.15s infinite;" /><rect x="52" y="186" width="68" height="14" rx="3" fill="#F08A80" style="animation:dropIn 12s 0.20s infinite;" /><rect x="52" y="168" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.25s infinite;" /><rect x="52" y="150" width="68" height="14" rx="3" fill="#E1141A" style="animation:dropIn 12s 0.30s infinite;" />
-      <text x="86" y="140" font-size="16" font-weight="700" text-anchor="middle" class="txt">70</text>
+      <text x="86" y="140" font-size="16" font-weight="700" text-anchor="middle" class="txt">68</text>
       <text x="86" y="304" font-size="12" font-weight="600" text-anchor="middle" class="muted">Commits</text>
     
       <rect x="164" y="258" width="68" height="14" rx="3" fill="#F7C6BF" style="animation:dropIn 12s 0.12s infinite;" /><rect x="164" y="240" width="68" height="14" rx="3" fill="#F7C6BF" style="animation:dropIn 12s 0.17s infinite;" />
