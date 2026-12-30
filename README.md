@@ -1,102 +1,82 @@
-<div align="center">
+## Delivery pipeline
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="TANISH — Full stack developer — React, Next.js, Node.js &amp; MongoDB" src="profile/cards/header-light.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=tanishbasu2002&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122549983%3Fu%3Dc9c49f2b74b28f79325882c9f74ed1f205366004%26v%3D4" alt="tanishbasu2002 hero visual" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-  <img alt="About me git log" src="profile/cards/about-light.svg" width="100%">
-</picture>
+**Tanish Basu** · Full-Stack Developer
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-  <img alt="Tech stack" src="profile/cards/stack-light.svg" width="100%">
-</picture>
+## Operating principles
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub stats" src="profile/cards/stats-light.svg" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img alt="Top languages" src="profile/cards/languages-light.svg" width="49%">
-</picture>
+<pre><code>ROLE        = Full-Stack Developer
+LOCATION    = Kolkata, West Bengal
+PUBLIC_REPOS = 41
+COMMUNITY   = 11 followers</code></pre>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution streak" src="profile/cards/streak-light.svg" width="100%">
-</picture>
+Detail-oriented and solution-driven Full-Stack Developer with hands-on experience in building scalable web applications using the MERN Stack (MongoDB, Express.js, React, Node.js) and Next.js. Adept at designing dynamic front-end user interfaces, developing efficient RESTful APIs, and optimizing database architectures. Seeking to leverage strong full-stack software development skills, modern JavaScript/TypeScript proficiency, and collaborative problem-solving capabilities to deliver high-impact web solutions in a fast-paced development team.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
-  <img alt="Featured projects" src="profile/cards/projects-heading-light.svg" width="100%">
-</picture>
+## Uptime in motion
 
-<a href="https://github.com/TanishBasu2002/HackHubb"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-  <img alt="HackHubb — Fullstack Web Ecosystem for Developers." src="profile/cards/project-1-light.svg" width="49%">
-</picture></a>
-<a href="https://github.com/TanishBasu2002/figcraft"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-  <img alt="figcraft — Collaborative interface design &amp; prototyping in Rust." src="profile/cards/project-2-light.svg" width="49%">
-</picture></a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tanishbasu2002&theme=github-dark" alt="tanishbasu2002 contribution activity" />
+</p>
 
-<a href="https://github.com/TanishBasu2002/solarius-labs-web"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="solarius-labs-web — Web platform &amp; showcase built for Solarius Labs." src="profile/cards/project-3-light.svg" width="49%">
-</picture></a>
-<a href="https://github.com/TanishBasu2002/Viyasagar-University-MCA-Syllebus-Tracker"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-  <img alt="MCA-Syllabus-Tracker — Vidyasagar University MCA syllabus progress tracker." src="profile/cards/project-4-light.svg" width="49%">
-</picture></a>
+## Service signals
 
-<a href="https://twitter.com/TanishBasu60653"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
-  <img alt="X / Twitter" src="profile/cards/link-1-light.svg" width="23%">
-</picture></a>
-<a href="https://github.com/TanishBasu2002"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
-  <img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%">
-</picture></a>
-<a href="https://www.linkedin.com/in/tanish-basu/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
-  <img alt="LinkedIn" src="profile/cards/link-3-light.svg" width="23%">
-</picture></a>
-<a href="mailto:tanishbasu50@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
-  <img alt="Email" src="profile/cards/link-4-light.svg" width="23%">
-</picture></a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=tanishbasu2002&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122549983%3Fu%3Dc9c49f2b74b28f79325882c9f74ed1f205366004%26v%3D4" alt="tanishbasu2002 stats visual" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
-  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
-</picture>
+<p><code>76 contributions</code> · <code>0 day streak</code></p>
 
----
+## Infrastructure shipped
+
+- **[HackHubb](https://github.com/TanishBasu2002/HackHubb)** — Fullstack Web Ecosystem for Developers · ⭐ 6
+- **[Spotify_Clone](https://github.com/TanishBasu2002/Spotify_Clone)** — A full stack clone of spotify · ⭐ 2
+- **[RETREAT-HOUSE](https://github.com/TanishBasu2002/RETREAT-HOUSE)** — Featured public work · ⭐ 2
+- **[Ai-Summarizer](https://github.com/TanishBasu2002/Ai-Summarizer)** — Featured public work · ⭐ 2
+- **[Blog-With-Database](https://github.com/TanishBasu2002/Blog-With-Database)** — Featured public work · ⭐ 2
+- **[Recreation-of-a-3D-portfolio](https://github.com/TanishBasu2002/Recreation-of-a-3D-portfolio)** — Featured public work · ⭐ 2
+
+## Platform toolkit
+
+<p><code>tanishbasu2002@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=tanishbasu2002&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122549983%3Fu%3Dc9c49f2b74b28f79325882c9f74ed1f205366004%26v%3D4" alt="tanishbasu2002 stack visual" />
+</p>
+
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=tanishbasu2002&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122549983%3Fu%3Dc9c49f2b74b28f79325882c9f74ed1f205366004%26v%3D4&website=http%3A%2F%2Ftanishbasu.dev%2F&linkedin=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ftanish-basu&email=tanishbasu50%40gmail.com" alt="tanishbasu2002 social visual" />
+</p>
+
+<a href="https://github.com/tanishbasu2002">GitHub</a> · <a href="http://tanishbasu.dev/">Website</a> · <a href="https://www.linkedin.com/in/tanish-basu">LinkedIn</a> · <a href="mailto:tanishbasu50@gmail.com">Email</a>
+
+<p align="center"><sub>Tanish Basu · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+
+## Experience
+
+**BIORON SOLUTIONS PRIVATE LIMITED — Full-Stack Developer Intern / Associate** · Aug 2023 – Nov 2023
+- Engineered responsive front-end interfaces using React and Next.js, improving user interface flow and component reusability across web applications.
+- Architected dynamic state management solutions and integrated RESTful APIs to enable seamless client-server communication and efficient data rendering.
+- Assisted backend operations by refining API endpoints and resolving system bug tickets, reducing server-side error frequency during API execution.
+
+**Education**
+
+- Master of Computer Applications (MCA) — Vidyasagar University (2025 – 2027)
+- Bachelor of Computer Applications (BCA) — Maulana Abul Kalam Azad University of Technology (MAKAUT) (2021 – 2024)
+
+**Projects**
+
+- **3D Interactive Portfolio Recreation** — Recreated a award-winning interactive 3D web experience, rendering complex web graphics using Three.js integrated seamlessly within a React application architecture. Optimized 3D asset rendering times to ensure smooth 60
+
 
 ### 🏆 Hacktoberfest Badges
 
 [![An image of @tanishbasu2002's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/tanishbasu2002)](https://holopin.io/@tanishbasu2002)
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tanishbasu)
-[![Profile Visits](https://visitcount.itsvg.in/api?id=TanishBasu2002&amp;icon=5&amp;color=12)](https://visitcount.itsvg.in)
 
-</div>
+
+
